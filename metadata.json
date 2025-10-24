@@ -1,0 +1,5 @@
+{
+  "name": "App-Trader-K2F",
+  "description": "A dashboard for traders featuring a simulated real-time chart for WIN/USD Index, along with user registration and login forms ready for backend integration.",
+  "requestFramePermissions": []
+}
